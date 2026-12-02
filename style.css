@@ -262,3 +262,38 @@ ul {
 .sobre-certificado:hover {
   background-color: #ff0101;
 }
+
+.sobre-certificado:hover {
+  background-color: #ff0101;
+}
+
+/* rodapé sempre colado embaixo, sem faixa branca */
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+footer.escola {
+  margin-top: auto;
+}
+
+/* título e texto da página Sobre, centralizados e maiores */
+.sobre {
+  width: 100%;
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 0 20px;
+  text-align: center;
+}
+
+.sobre-titulo {
+  color: #891717;
+  font-size: 40px;
+  margin-bottom: 20px;
+}
+
+.sobre-texto {
+  font-size: 22px;
+  margin-bottom: 30px;
+}
