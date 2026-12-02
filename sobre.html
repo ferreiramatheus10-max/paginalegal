@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-
+scale=1.0">
+
+<title>Home | Gaúchos do Inter</title>
+
+<ul>
+    <li><a href="index.html">Início</a></li>
+    <li><a href="historia.html">História</a></li>
+    <li><a href="troféus.html">Troféus</a></li>
+    <li><a href="sorry.html">Sorry</a></li>
+    <li><a href="jogo.html">Jogo</a></li>
+    <li><a href="contato.html">Contato</a></li>
+    <li><a href="sobre.html">Sobre</a></li>
+</ul>
+
+<link rel="icon" type="imagem/png" href="flamengoooooo.png'">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!--header é a parte do cabeçalho do site, é o topo da página-->
+<header class="cabecalho-itens">
+
+<img class="cabecalho_imagem" src="flamengoooooo.png"Logo da
+
+Página>
+
+<h1 class="titulo_site">GAÚCHOS DO INTER</h1>
+<div class="sociais">
+<img class="sociais" src="zap.png" alt="Logo do Whats da Escola">
+<img class="sociais" src="x.png" alt="Facebook da Escola">
+<img class="sociais" src="instagram.png"alt="Instagram da Escola">
+</div>
+</header>
+
+<!--Seção rodapé é a parte final da paragrafo 3 da página-->
+<footer class="escola">
+<img class="logo_rodape" src="flamengoooooo.png" alt="Logo
+da Escola">
+<h2 class="escola-título">Mais informações entre em contato<a
+class="link" href="https://wa.me/5541676769692"> 41 9.6767-6969
+</a></h2>
+<p></p>
+<p>©2024 | Fanáticos pelo Gremio | Nenhum Direito Reservado, eu acho.
+Política de pestista não é do balacobaco | Vazamento de dados | Encarregado de
+
+dados</p>
+<p> </p>
+</footer>
+
+<script>
+  const secao = document.createElement("section");
+  secao.className = "sobre";
+
+  // título
+  const titulo = document.createElement("h2");
+  titulo.className = "sobre-titulo";
+  titulo.textContent = "Sobre o site";
+
+  // texto "sério"
+  const texto = document.createElement("p");
+  texto.className = "sobre-texto";
+  texto.textContent =
+    "Este é um site institucional, 100% sério e confiável. Abaixo você acompanha informações importantes para todo torcedor.";
+
+  // ---------- CONTAGEM REGRESSIVA ----------
+  // TROQUE A DATA AQUI (ano, mês-1, dia, hora, minuto)
+  const dataRebaixamento = new Date(2027, 11, 5, 18, 0, 0);
+
+  const caixaContagem = document.createElement("div");
+  caixaContagem.className = "sobre-caixa";
+
+  const tituloContagem = document.createElement("h3");
+  tituloContagem.textContent = "Contagem regressiva para o rebaixamento do Grêmio";
+
+  const contagem = document.createElement("p");
+  contagem.className = "sobre-contagem";
+
+  function atualizar() {
+    const falta = dataRebaixamento - new Date();
+
+    if (falta <= 0) {
+      contagem.textContent = "É HOJE! O rebaixamento chegou!";
+      clearInterval(relogio);
+      return;
+    }
+
+    const dias = Math.floor(falta / (1000 * 60 * 60 * 24));
+    const horas = Math.floor((falta / (1000 * 60 * 60)) % 24);
+    const minutos = Math.floor((falta / (1000 * 60)) % 60);
+    const segundos = Math.floor((falta / 1000) % 60);
+
+    contagem.textContent =
+      dias + " dias  " + horas + "h  " + minutos + "min  " + segundos + "s";
+  }
+
+  const relogio = setInterval(atualizar, 1000);
+  atualizar();
+
+  caixaContagem.appendChild(tituloContagem);
+  caixaContagem.appendChild(contagem);
+
+  // ---------- CERTIFICADO ----------
+  const caixaCertificado = document.createElement("div");
+  caixaCertificado.className = "sobre-caixa";
+
+  const tituloCert = document.createElement("h3");
+  tituloCert.textContent = "Certificado oficial de torcedor do Grêmio";
+
+  const botaoCert = document.createElement("button");
+  botaoCert.className = "sobre-certificado";
+  botaoCert.textContent = "Baixar certificado (PDF)";
+
+  botaoCert.addEventListener("click", function () {
+    // abre o rickroll em nova guia
+    window.open("https://youtu.be/dQw4w9WgXcQ", "_blank", "noopener");
+    alert("Erro: certificado não encontrado. O Grêmio não tem Mundial.");
+  });
+
+  caixaCertificado.appendChild(tituloCert);
+  caixaCertificado.appendChild(botaoCert);
+
+  // ---------- MONTAGEM ----------
+  secao.appendChild(titulo);
+  secao.appendChild(texto);
+  secao.appendChild(caixaContagem);
+  secao.appendChild(caixaCertificado);
+
+  const rodape = document.querySelector("footer.escola");
+  rodape.parentNode.insertBefore(secao, rodape);
+</script>
+
+</body>
+
+</html>

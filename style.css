@@ -229,3 +229,36 @@ ul {
   font-weight: bold;
   color: #891717;
 }
+
+.sobre-caixa {
+  max-width: 600px;
+  margin: 0 auto 30px auto;
+  padding: 24px;
+  border: 3px solid #891717;
+  border-radius: 10px;
+}
+
+.sobre-caixa h3 {
+  color: #891717;
+  margin-bottom: 16px;
+}
+
+.sobre-contagem {
+  font-size: 28px;
+  font-weight: bold;
+  color: #891717;
+}
+
+.sobre-certificado {
+  background-color: #891717;
+  color: white;
+  font-size: 18px;
+  padding: 12px 28px;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+}
+
+.sobre-certificado:hover {
+  background-color: #ff0101;
+}
