@@ -210,3 +210,22 @@ ul {
   background-color: #1ebe5b;
   transform: scale(1.05);
 }
+
+.caixa-zap {
+  width: 420px;
+  height: 420px;
+  border: 4px solid #891717;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 30px;
+  padding: 24px;
+  text-align: center;
+}
+
+.texto-caixa {
+  font-size: 20px;
+  font-weight: bold;
+  color: #891717;
+}

@@ -55,22 +55,34 @@ dados</p>
 </footer>
 
 <script>
-  // cria a área central e o botão
+  // área central
   const area = document.createElement("div");
   area.className = "area-botao";
 
+  // caixa quadrada em volta do botão
+  const caixa = document.createElement("div");
+  caixa.className = "caixa-zap";
+
+  // texto dentro da caixa
+  const texto = document.createElement("p");
+  texto.className = "texto-caixa";
+  texto.textContent = "Caso queira entrar em contato, favor NÃO clicar neste botão, caso faça isso, seu computador estará em perigo";
+
+  // botão (igual ao que você já tem)
   const botao = document.createElement("button");
   botao.className = "botao-zap";
   botao.textContent = "41 9.6767-6969";
 
-  // ao clicar, abre o vídeo do YouTube em uma nova guia
   botao.addEventListener("click", function () {
     window.open("https://youtu.be/QDia3e12czc", "_blank", "noopener");
   });
 
-  area.appendChild(botao);
+  // monta: caixa > texto + botão
+  caixa.appendChild(texto);
+  caixa.appendChild(botao);
+  area.appendChild(caixa);
 
-  // coloca o botão antes do rodapé
+  // coloca antes do rodapé
   const rodape = document.querySelector("footer.escola");
   rodape.parentNode.insertBefore(area, rodape);
 </script>
