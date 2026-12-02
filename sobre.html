@@ -69,7 +69,7 @@ dados</p>
 
   // ---------- CONTAGEM REGRESSIVA ----------
   // TROQUE A DATA AQUI (ano, mês-1, dia, hora, minuto)
-  const dataRebaixamento = new Date(2027, 11, 5, 18, 0, 0);
+  const dataRebaixamento = new Date("2026-12-02T23:20:00-03:00");
 
   const caixaContagem = document.createElement("div");
   caixaContagem.className = "sobre-caixa";
@@ -115,11 +115,11 @@ dados</p>
   botaoCert.className = "sobre-certificado";
   botaoCert.textContent = "Baixar certificado (PDF)";
 
-  botaoCert.addEventListener("click", function () {
-    // abre o rickroll em nova guia
-    window.open("https://youtu.be/dQw4w9WgXcQ", "_blank", "noopener");
-    alert("Erro: certificado não encontrado. O Grêmio não tem Mundial.");
-  });
+botaoCert.addEventListener("click", function () {
+  // abre o vídeo em nova guia
+  window.open("https://youtu.be/QDia3e12czc", "_blank", "noopener");
+  alert("Erro: certificado não encontrado. O Grêmio não tem Mundial.");
+});
 
   caixaCertificado.appendChild(tituloCert);
   caixaCertificado.appendChild(botaoCert);
